@@ -17,3 +17,11 @@ This has the following
 Vignesh M
 Karthickraja
 Sathish
+
+## Time Table
+
+28-Nov  - FN -  Logistics
+29-Nov  - AN -  Project Management
+04-Dec  - AN -  Quality Management
+05-Dec  - FN -  Supply Chain
+06-Dec  - FN -  Materials
